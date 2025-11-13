@@ -1,0 +1,9 @@
+com\studentmanagement\model\Student.class
+com\studentmanagement\model\Payment.class
+com\studentmanagement\config\AppConfig.class
+com\studentmanagement\model\Course.class
+com\studentmanagement\service\StudentService.class
+com\studentmanagement\MainApp.class
+com\studentmanagement\dao\StudentDAO.class
+com\studentmanagement\config\HibernateConfig.class
+com\studentmanagement\service\FeeService.class
